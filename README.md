@@ -110,30 +110,23 @@ Behavioral Detection
 <td>
 <code>FTK Imager</code><br/>
 <code>Autopsy</code><br/>
-<code>Volatility 3</code><br/>
-<code>SIFT Workstation</code><br/>
-<code>Eric Zimmerman Tools</code>
+<code>Volatility </code><br/>
 </td>
 <td>
 <code>Wireshark</code><br/>
 <code>Zeek</code><br/>
 <code>Nmap</code><br/>
-<code>tcpdump</code><br/>
-<code>NetworkMiner</code>
 </td>
 <td>
 <code>Suricata</code><br/>
 <code>Splunk</code><br/>
 <code>Microsoft Sentinel</code><br/>
 <code>Wazuh</code><br/>
-<code>YARA</code>
 </td>
 <td>
 <code>Python</code><br/>
 <code>PowerShell</code><br/>
 <code>Bash</code><br/>
-<code>Pandas</code><br/>
-<code>RegEx</code>
 </td>
 <td>
 <code>MITRE ATT&amp;CK</code><br/>
